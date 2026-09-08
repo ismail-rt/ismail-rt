@@ -21,7 +21,8 @@ Contributions to projects I do not own — the links I want on a résumé.
 
 | Project | Change | |
 | --- | --- | --- |
-| **[EmDash CMS](https://github.com/emdash-cms/emdash)** · TypeScript / Node | Archives widget skipped every post because `publishedAt` arrives as a `Date`, not a string. Grouping helper + tests. | [PR #2876](https://github.com/emdash-cms/emdash/pull/2876) · in review |
+| **[EmDash CMS](https://github.com/emdash-cms/emdash)** · TypeScript / Node | Admin “View published” and “Live View” links 404'd on translated entries. Locale-aware URL routing with Astro `prefixDefaultLocale` support. | [PR #2895](https://github.com/emdash-cms/emdash/pull/2895) · merged |
+| **[EmDash CMS](https://github.com/emdash-cms/emdash)** · TypeScript / Node | Archives widget skipped every post because `publishedAt` arrives as a `Date`, not a string. Grouping helper + tests. | [PR #2876](https://github.com/emdash-cms/emdash/pull/2876) · merged |
 | **[MCP Rust SDK](https://github.com/modelcontextprotocol/rust-sdk)** · official protocol client | Empty `cacheScope` on `tools/list` dropped the whole tool list. Treat `""` as omitted. | [PR #1241](https://github.com/modelcontextprotocol/rust-sdk/pull/1241) · in review |
 
 I work on MCP from **Python** and **Node**; the Rust SDK is where that protocol lives. EmDash is the Node/TypeScript CMS I use and now contribute to.
