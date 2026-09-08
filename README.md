@@ -17,8 +17,6 @@
 
 ## Open source
 
-Contributions to projects I do not own — the links I want on a résumé.
-
 | Project | Change | |
 | --- | --- | --- |
 | **[EmDash CMS](https://github.com/emdash-cms/emdash)** · TypeScript / Node | Admin “View published” and “Live View” links 404'd on translated entries. Locale-aware URL routing with Astro `prefixDefaultLocale` support. | [PR #2895](https://github.com/emdash-cms/emdash/pull/2895) · merged |
